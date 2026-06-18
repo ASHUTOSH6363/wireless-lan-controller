@@ -1,0 +1,23 @@
+{
+  "title": "Wireless LAN Controller (WLC)",
+  "subtitle": "Centralized Wireless Network Management Platform",
+  "description": "A Wireless LAN Controller (WLC) is a network device that centrally manages multiple Wireless Access Points (APs) across an enterprise Wi-Fi infrastructure. It provides centralized configuration, security enforcement, authentication, roaming, policy control, monitoring, and high availability for wireless networks.",
+  "points": [
+    {
+      "title": "Centralized AP Management",
+      "desc": "Configure and manage hundreds of Access Points from a single controller."
+    },
+    {
+      "title": "Security & Authentication",
+      "desc": "Integrates with WPA2, WPA3, 802.1X, RADIUS and AAA services."
+    },
+    {
+      "title": "Roaming & Mobility",
+      "desc": "Provides seamless client roaming between Access Points."
+    },
+    {
+      "title": "High Availability",
+      "desc": "Supports Active/Standby redundancy for uninterrupted wireless services."
+    }
+  ]
+}

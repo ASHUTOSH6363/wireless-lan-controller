@@ -1,0 +1,42 @@
+{
+  "title": "Wireless Media Resources",
+  "subtitle": "Optimizing Voice, Video and Real-Time Applications",
+
+  "items": [
+    {
+      "title": "Quality of Service (QoS)",
+      "desc": "Prioritizes critical applications such as voice and video traffic.",
+      "icon": "shield",
+      "color": "#D6EAF8",
+      "border": "#85C1E9"
+    },
+    {
+      "title": "Voice over Wi-Fi",
+      "desc": "Supports wireless voice communications with low latency and packet loss.",
+      "icon": "globe",
+      "color": "#E8DFF5",
+      "border": "#C39BD3"
+    },
+    {
+      "title": "Video Optimization",
+      "desc": "Enhances streaming and conferencing performance over WLANs.",
+      "icon": "server",
+      "color": "#D5F5E3",
+      "border": "#7DCEA0"
+    },
+    {
+      "title": "Traffic Classification",
+      "desc": "Identifies and prioritizes application traffic types automatically.",
+      "icon": "database",
+      "color": "#FBE5D6",
+      "border": "#E8B89C"
+    },
+    {
+      "title": "Bandwidth Management",
+      "desc": "Allocates wireless resources efficiently for real-time services.",
+      "icon": "sync",
+      "color": "#FDEBD0",
+      "border": "#D4AC0D"
+    }
+  ]
+}

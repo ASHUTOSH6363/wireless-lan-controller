@@ -1,0 +1,43 @@
+{
+  "title": "Wireless LAN Controller Architecture",
+  "subtitle": "Centralized wireless management architecture in enterprise networks",
+
+  "controller": {
+    "title": "Wireless LAN Controller (WLC)",
+    "desc": "Central brain of the wireless network managing Access Points, WLANs, security policies and client mobility."
+  },
+
+  "components": [
+    "CAPWAP Control",
+    "CAPWAP Data",
+    "RF Management",
+    "Mobility Services"
+  ],
+
+  "devices": [
+    {
+      "title": "Access Point 1",
+      "desc": "Provides wireless coverage and forwards traffic through CAPWAP.",
+      "color": "#D6EAF8",
+      "border": "#85C1E9"
+    },
+    {
+      "title": "Access Point 2",
+      "desc": "Extends wireless coverage while centrally managed by the WLC.",
+      "color": "#E8DFF5",
+      "border": "#C39BD3"
+    },
+    {
+      "title": "Wireless Clients",
+      "desc": "Laptops, phones and tablets connecting through enterprise WLANs.",
+      "color": "#D5F5E3",
+      "border": "#7DCEA0"
+    },
+    {
+      "title": "Mobility Group",
+      "desc": "Supports seamless roaming between access points and controllers.",
+      "color": "#FBE5D6",
+      "border": "#E8B89C"
+    }
+  ]
+}

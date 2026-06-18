@@ -1,0 +1,46 @@
+{
+  "title": "Wireless Mobility",
+  "subtitle": "Seamless Roaming and Continuous Connectivity Across Wireless Networks",
+
+  "items": [
+    {
+      "title": "Layer 2 Roaming",
+      "desc": "Clients move between access points within the same VLAN without changing IP addresses.",
+      "icon": "wifi",
+      "color": "#D6EAF8",
+      "border": "#85C1E9"
+    },
+
+    {
+      "title": "Layer 3 Roaming",
+      "desc": "Maintains client connectivity when moving across different VLANs and subnets.",
+      "icon": "network",
+      "color": "#E8DFF5",
+      "border": "#C39BD3"
+    },
+
+    {
+      "title": "Mobility Groups",
+      "desc": "Controllers exchange client information to support seamless roaming across the wireless network.",
+      "icon": "group",
+      "color": "#D5F5E3",
+      "border": "#7DCEA0"
+    },
+
+    {
+      "title": "Fast Secure Roaming",
+      "desc": "802.11r and related technologies reduce authentication delays during roaming.",
+      "icon": "security",
+      "color": "#FBE5D6",
+      "border": "#E8B89C"
+    },
+
+    {
+      "title": "Guest Mobility",
+      "desc": "Allows guest users to move across wireless coverage areas while maintaining sessions.",
+      "icon": "globe",
+      "color": "#FDEBD0",
+      "border": "#D4AC0D"
+    }
+  ]
+}

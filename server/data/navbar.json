@@ -1,0 +1,51 @@
+{
+  "brand": "Wireless LAN Controller",
+
+  "links": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    
+    {
+      "id": "architecture",
+      "label": "Architecture"
+    },
+    {
+      "id": "capwap",
+      "label": "CAPWAP"
+    },
+    {
+      "id": "protocols",
+      "label": "Protocols"
+    },
+    {
+      "id": "advantages",
+      "label": "Benefits"
+    },
+    {
+      "id": "media-resources",
+      "label": "Services"
+    },
+    {
+      "id": "security",
+      "label": "Security"
+    },
+    {
+      "id": "mobility",
+      "label": "Mobility"
+    },
+    {
+      "id": "high-availability",
+      "label": "High Availability"
+    },
+    {
+      "id": "troubleshooting",
+      "label": "Troubleshooting"
+    },
+    {
+      "id": "diagnostic-guide",
+      "label": "Diagnostic Guide"
+    }
+  ]
+}

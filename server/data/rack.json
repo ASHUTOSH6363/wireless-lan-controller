@@ -1,0 +1,30 @@
+{
+  "title": "Wireless LAN Infrastructure",
+  "subtitle": "Enterprise Wireless Network Components",
+  "items": [
+    {
+      "title": "Wireless LAN Controller",
+      "desc": "Centralized management platform for Access Points, WLANs, RF optimization, security policies, and roaming services."
+    },
+    {
+      "title": "Access Points",
+      "desc": "Provide wireless connectivity to clients and establish CAPWAP tunnels with the Wireless LAN Controller."
+    },
+    {
+      "title": "Core Switch",
+      "desc": "Provides Layer 3 connectivity between WLC, Access Points, and enterprise resources."
+    },
+    {
+      "title": "Distribution Switch",
+      "desc": "Aggregates access layer traffic and forwards wireless traffic toward the core network."
+    },
+    {
+      "title": "DHCP Server",
+      "desc": "Assigns IP addresses and network parameters to wireless clients and Access Points."
+    },
+    {
+      "title": "Authentication Server",
+      "desc": "RADIUS/AAA server used for 802.1X authentication and secure wireless access."
+    }
+  ]
+}

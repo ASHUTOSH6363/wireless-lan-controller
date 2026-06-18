@@ -1,0 +1,38 @@
+{
+  "title": "Wireless LAN Troubleshooting",
+  "subtitle": "Common WLAN issues and recommended troubleshooting workflow.",
+  "items": [
+    {
+      "title": "Client Cannot Join WLAN",
+      "desc": "Verify SSID broadcast, WLAN status, AP availability, and client authentication process."
+    },
+    {
+      "title": "Authentication Failure",
+      "desc": "Check RADIUS reachability, AAA configuration, shared secrets, and user credentials."
+    },
+    {
+      "title": "DHCP Address Issues",
+      "desc": "Confirm DHCP scope availability, VLAN mappings, helper addresses, and IP lease assignment."
+    },
+    {
+      "title": "Poor Wireless Coverage",
+      "desc": "Review AP placement, signal strength, interference levels, and RF profiles."
+    },
+    {
+      "title": "Client Roaming Problems",
+      "desc": "Verify mobility groups, AP neighbor relationships, and fast roaming configuration."
+    },
+    {
+      "title": "High Latency or Packet Loss",
+      "desc": "Analyze channel utilization, interference sources, QoS policies, and uplink connectivity."
+    },
+    {
+      "title": "CAPWAP Join Failure",
+      "desc": "Check controller discovery, DNS resolution, DHCP Option 43, and CAPWAP connectivity."
+    },
+    {
+      "title": "Controller Reachability Issues",
+      "desc": "Verify routing paths, VLAN configuration, firewall rules, and management interfaces."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Wireless Security & Access Control",
+  "subtitle": "Protecting enterprise WLANs using authentication, encryption, and policy enforcement.",
+  "items": [
+    {
+      "icon": "shield",
+      "title": "WPA2 / WPA3 Security",
+      "desc": "Encrypts wireless traffic between clients and access points to ensure confidentiality and secure communication.",
+      "color": "linear-gradient(135deg,#FADBD8,#FFF5F4)",
+      "border": "#E59866"
+    },
+    {
+      "icon": "server",
+      "title": "802.1X Authentication",
+      "desc": "Uses RADIUS authentication to verify users and devices before granting WLAN access.",
+      "color": "linear-gradient(135deg,#D6EAF8,#EEF7FD)",
+      "border": "#85C1E9"
+    },
+    {
+      "icon": "lock",
+      "title": "AAA Integration",
+      "desc": "Integrates with Cisco ISE, RADIUS, or TACACS+ servers for centralized authentication and authorization.",
+      "color": "linear-gradient(135deg,#E8DFF5,#F4ECF7)",
+      "border": "#C39BD3"
+    },
+    {
+      "icon": "network",
+      "title": "Guest Access",
+      "desc": "Provides isolated internet connectivity for visitors without exposing internal enterprise resources.",
+      "color": "linear-gradient(135deg,#D5F5E3,#EAFAF1)",
+      "border": "#7DCEA0"
+    }
+  ]
+}

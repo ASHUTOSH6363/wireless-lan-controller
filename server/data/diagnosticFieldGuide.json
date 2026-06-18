@@ -1,0 +1,93 @@
+{
+  "title": "WLC Diagnostic Field Guide",
+  "description": "Operational Troubleshooting Flows for Wireless LAN Networks",
+
+  "flows": [
+    {
+      "title": "AP Join Failure Flow",
+      "color": "linear-gradient(135deg,#D6EAF8,#EEF7FD)",
+      "border": "#85C1E9",
+
+      "start": "Access Point Boots",
+
+      "result": "AP Successfully Joins WLC",
+
+      "steps": [
+        {
+          "question": "Gets IP Address from DHCP?",
+          "action": "Verify DHCP Scope and VLAN"
+        },
+        {
+          "question": "Discovers WLC?",
+          "action": "Check DHCP Option 43 or DNS Entry"
+        },
+        {
+          "question": "CAPWAP Reachable?",
+          "action": "Verify Routing and Firewall Rules"
+        },
+        {
+          "question": "Software Version Compatible?",
+          "action": "Upgrade AP or WLC Image"
+        }
+      ]
+    },
+
+    {
+      "title": "Client Authentication Failure",
+      "color": "linear-gradient(135deg,#E8DFF5,#F4ECF7)",
+      "border": "#C39BD3",
+
+      "start": "Client Attempts to Join WLAN",
+
+      "result": "Client Successfully Authenticated",
+
+      "steps": [
+        {
+          "question": "SSID Visible?",
+          "action": "Verify WLAN Enabled"
+        },
+        {
+          "question": "Correct Credentials?",
+          "action": "Reset User Credentials"
+        },
+        {
+          "question": "AAA / RADIUS Reachable?",
+          "action": "Verify Radius Server Connectivity"
+        },
+        {
+          "question": "Authentication Policy Valid?",
+          "action": "Review WLAN Security Settings"
+        }
+      ]
+    },
+
+    {
+      "title": "Poor Wireless Performance",
+      "color": "linear-gradient(135deg,#FBE5D6,#FFF4EC)",
+      "border": "#E8B89C",
+
+      "start": "Users Report Slow Wi-Fi",
+
+      "result": "Wireless Performance Restored",
+
+      "steps": [
+        {
+          "question": "High RF Interference?",
+          "action": "Change Channel Assignment"
+        },
+        {
+          "question": "High Client Density?",
+          "action": "Deploy Additional APs"
+        },
+        {
+          "question": "Low Signal Strength?",
+          "action": "Adjust AP Placement"
+        },
+        {
+          "question": "Bandwidth Saturation?",
+          "action": "Apply QoS Policies"
+        }
+      ]
+    }
+  ]
+}

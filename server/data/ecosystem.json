@@ -1,0 +1,54 @@
+{
+  "title": "Wireless LAN Ecosystem",
+  "subtitle": "Core Components Working Together in a Cisco Wireless Network",
+
+  "nodes": [
+    {
+      "title": "Wireless LAN Controller",
+      "desc": "Centralized platform for WLAN management, security and RF optimization.",
+      "icon": "controller",
+      "color": "#D6EAF8",
+      "border": "#85C1E9"
+    },
+
+    {
+      "title": "Access Points",
+      "desc": "Provide wireless coverage and connect clients to the network.",
+      "icon": "ap",
+      "color": "#E8DFF5",
+      "border": "#C39BD3"
+    },
+
+    {
+      "title": "Wireless Clients",
+      "desc": "Laptops, smartphones and tablets accessing WLAN services.",
+      "icon": "client",
+      "color": "#D5F5E3",
+      "border": "#7DCEA0"
+    },
+
+    {
+      "title": "AAA / RADIUS Server",
+      "desc": "Handles authentication, authorization and accounting services.",
+      "icon": "security",
+      "color": "#FBE5D6",
+      "border": "#E8B89C"
+    },
+
+    {
+      "title": "Network Infrastructure",
+      "desc": "Switches and routers providing connectivity between APs and WLC.",
+      "icon": "network",
+      "color": "#FDEBD0",
+      "border": "#D4AC0D"
+    },
+
+    {
+      "title": "Guest Access Services",
+      "desc": "Provides secure internet access for guest users and visitors.",
+      "icon": "guest",
+      "color": "#FADBD8",
+      "border": "#E74C3C"
+    }
+  ]
+}

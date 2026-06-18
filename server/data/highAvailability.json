@@ -1,0 +1,42 @@
+{
+  "title": "Wireless High Availability",
+  "subtitle": "Ensuring Continuous Wireless Connectivity and Controller Redundancy",
+
+  "items": [
+    {
+      "title": "Controller Redundancy",
+      "desc": "Primary and secondary controllers provide failover protection during controller outages.",
+      "icon": "server",
+      "color": "#D6EAF8",
+      "border": "#85C1E9"
+    },
+    {
+      "title": "Stateful Switchover (SSO)",
+      "desc": "Maintains client sessions and AP connectivity during active controller failure.",
+      "icon": "sync",
+      "color": "#E8DFF5",
+      "border": "#C39BD3"
+    },
+    {
+      "title": "AP Failover",
+      "desc": "Access Points automatically join a backup controller if the primary controller becomes unavailable.",
+      "icon": "shield",
+      "color": "#D5F5E3",
+      "border": "#7DCEA0"
+    },
+    {
+      "title": "Client Roaming Continuity",
+      "desc": "Allows users to stay connected during controller failover events.",
+      "icon": "globe",
+      "color": "#FBE5D6",
+      "border": "#E8B89C"
+    },
+    {
+      "title": "Mobility Groups",
+      "desc": "Controllers share roaming and session information for uninterrupted service.",
+      "icon": "database",
+      "color": "#FDEBD0",
+      "border": "#D4AC0D"
+    }
+  ]
+}
